@@ -1,0 +1,2 @@
+## Window Object
+the window object is a global object provided by the browser that represents the window containing the DOM document. It is browser's object and is automatically created by browser. It has a lot of properties for eg. prompt and alert

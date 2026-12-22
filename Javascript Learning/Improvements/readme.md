@@ -1,0 +1,2 @@
+- In this folder, we have made the improvements on writing the js Code. 
+- Means what things we have to avoid and what things we should follow in order to improve our writing of code.

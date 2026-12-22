@@ -1,0 +1,2 @@
+## DOM Level 0 event handlers
+Each element has event handler properties such as onclick. To assign an event handler, you set the property to a function in JS.It is some kind of same like HTML_Event_Atrribute but it is written in JS with the help of function.
